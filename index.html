@@ -189,7 +189,52 @@
         <section id="contato" class="section bg-alt">
             <div class="container">
                 <h2 class="section-title">Entre em <span class="highlight">Contato</span></h2>
-                <p style="text-align: center; margin-bottom: 2rem; color: var(--text-muted);">Estou sempre aberto para discutir novos projetos, ideias criativas ou oportunidades de fazer parte de suas visões. <br> <strong>E-mail direto: jeannn.dev@gmail.com</strong></p>
+                <p class="contact-subtitle">Estou sempre aberto para discutir novos projetos, ideias criativas ou oportunidades incríveis. Vamos conversar!</p>
+
+                <!-- Cards de contato direto -->
+                <div class="contact-cards">
+                    <!-- Card Gmail -->
+                    <a href="mailto:jeannn.dev@gmail.com" class="contact-card" id="contact-gmail">
+                        <div class="contact-card-icon gmail-icon">
+                            <!-- Ícone Gmail oficial -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="36" height="36">
+                                <rect width="512" height="512" rx="80" fill="#fff"/>
+                                <path fill="#EA4335" d="M90 391V162l166 120z"/>
+                                <path fill="#34A853" d="M422 391V162L256 282z"/>
+                                <path fill="#FBBC05" d="M422 130v32L256 282 90 162v-32l166 120z"/>
+                                <path fill="#4285F4" d="M90 391h56V244L90 162zm276 0h56V162l-56 82z"/>
+                                <path fill="#C5221F" d="M422 130l-56 82-110 70-110-70-56-82a28 28 0 0 1 28-26h276a28 28 0 0 1 28 26z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">Gmail</span>
+                            <span class="contact-card-value">jeannn.dev@gmail.com</span>
+                        </div>
+                        <div class="contact-card-arrow">→</div>
+                    </a>
+
+                    <!-- Card LinkedIn -->
+                    <a href="https://www.linkedin.com/in/jean-correa-908720292/" target="_blank" class="contact-card" id="contact-linkedin">
+                        <div class="contact-card-icon linkedin-icon">
+                            <!-- Ícone LinkedIn oficial -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="36" height="36">
+                                <rect width="72" height="72" rx="10" fill="#0A66C2"/>
+                                <path fill="#fff" d="M13.74 28.9H24.1v29.73H13.74zm5.18-16.53a6.04 6.04 0 1 1 0 12.08 6.04 6.04 0 0 1 0-12.08zM29.3 28.9h9.9v4.07h.14c1.38-2.61 4.75-5.36 9.77-5.36C59.6 27.6 62 33.38 62 42.13v16.5h-10.3V44.1c0-3.4-.06-7.77-4.73-7.77-4.74 0-5.46 3.7-5.46 7.52v14.78H31.27l.03-29.73z"/>
+                            </svg>
+                        </div>
+                        <div class="contact-card-info">
+                            <span class="contact-card-label">LinkedIn</span>
+                            <span class="contact-card-value">jean-correa-908720292</span>
+                        </div>
+                        <div class="contact-card-arrow">→</div>
+                    </a>
+                </div>
+
+                <!-- Divisor -->
+                <div class="contact-divider">
+                    <span>ou envie uma mensagem direta</span>
+                </div>
+
                 <div class="contact-wrapper">
                     <!-- Formulário de contato para envio de mensagens -->
                     <form id="contact-form" class="form">

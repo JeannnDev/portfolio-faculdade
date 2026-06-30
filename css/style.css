@@ -283,8 +283,128 @@ header {
 .card-link:hover { text-decoration: underline; }
 
 /* ==========================================================================
-   Seção: Contato (Formulário)
+   Seção: Contato (Cards + Formulário)
    ========================================================================== */
+
+/* Subtítulo da seção */
+.contact-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Grid de cards de contato direto */
+.contact-cards {
+    display: flex;
+    gap: 1.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+}
+
+/* Card individual */
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 1.25rem 1.75rem;
+    min-width: 280px;
+    max-width: 380px;
+    flex: 1;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+    text-decoration: none;
+    color: inherit;
+    position: relative;
+    overflow: hidden;
+}
+.contact-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.3s;
+    border-radius: 16px;
+}
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: transparent;
+}
+#contact-gmail:hover { box-shadow: 0 12px 35px rgba(234, 67, 53, 0.3); border-color: rgba(234, 67, 53, 0.5); }
+#contact-linkedin:hover { box-shadow: 0 12px 35px rgba(10, 102, 194, 0.3); border-color: rgba(10, 102, 194, 0.5); }
+
+/* Ícone do card */
+.contact-card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+.gmail-icon { background: transparent; }
+.linkedin-icon { background: transparent; }
+
+/* Textos do card */
+.contact-card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    flex: 1;
+}
+.contact-card-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+}
+.contact-card-value {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+/* Seta do card */
+.contact-card-arrow {
+    font-size: 1.4rem;
+    color: var(--text-muted);
+    transition: transform 0.3s, color 0.3s;
+    margin-left: auto;
+}
+.contact-card:hover .contact-card-arrow {
+    transform: translateX(5px);
+    color: var(--primary);
+}
+
+/* Divisor entre cards e formulário */
+.contact-divider {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 600px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+.contact-divider::before,
+.contact-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border-color);
+}
+
+/* Wrapper do formulário */
 .contact-wrapper {
     max-width: 600px;
     margin: 0 auto;
