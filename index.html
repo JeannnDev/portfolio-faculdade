@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jean Correa - Desenvolvedor FullStack</title>
+    <meta name="description" content="Desenvolvedor FullStack especializado em soluções robustas e escaláveis, automações de alto impacto e integrações com TOTVS Protheus.">
+    <!-- Link para o arquivo CSS de estilos -->
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="dark-mode">
+    <!-- Cabeçalho com o menu de navegação fixo -->
+    <header id="navbar">
+        <!-- Logo à esquerda -->
+        <div class="logo">Jean.dev</div>
+
+        <!-- Navegação central por âncoras (Anchor Navigation) -->
+        <nav class="nav-center">
+            <ul class="nav-links">
+                <li><a href="#sobre">Sobre Mim</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#portfolio">Portfólio</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Ações à direita: tema + hambúrguer -->
+        <div class="nav-actions">
+            <!-- Botão para alternar tema claro/escuro -->
+            <button id="theme-toggle" class="theme-btn" title="Alternar tema">🌙</button>
+            <!-- Menu hambúrguer para dispositivos móveis -->
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção 1: Sobre Mim -->
+        <section id="sobre" class="section">
+            <div class="container">
+                <div class="about-content" style="flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 3rem;">
+                    <!-- Foto de Perfil -->
+                    <div class="profile-pic" style="width: 250px; height: 250px; border-radius: 50%; overflow: hidden; border: 4px solid var(--primary); box-shadow: 0 0 20px var(--primary-glow);">
+                        <img src="imagens/tecnologia02.png" alt="Foto de Jean Correa" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="text-content" style="text-align: left; max-width: 600px;">
+                        <!-- Título de apresentação -->
+                        <h1>Olá, eu sou o Jean Correa, <br><span class="highlight">Desenvolvedor FullStack</span></h1>
+                        <p>Graduando em Engenharia de Software. Especialista em arquiteturas FullStack, automações de alto impacto e integrações nativas com TOTVS Protheus (ADVPL). Domino tecnologias como React, Node.js, Python, PostgreSQL e Supabase.</p>
+                        <div class="social-links" style="margin-bottom: 2rem;">
+                            <a href="https://github.com/JeannnDev" target="_blank" style="margin-right: 15px; color: var(--primary); font-weight: 600;">GitHub</a>
+                            <a href="https://www.linkedin.com/in/jean-correa-908720292/" target="_blank" style="color: var(--primary); font-weight: 600;">LinkedIn</a>
+                        </div>
+                        <a href="#portfolio" class="btn pulse-btn">Ver Meus Projetos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: Formação -->
+        <section id="formacao" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title">Minha <span class="highlight">Formação</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Bacharelado em Engenharia de Software</h3>
+                            <p class="date">Em andamento</p>
+                            <p>UNINTER Centro Universitário Internacional.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Formações Alura e TOTVS</h3>
+                            <p class="date">Finalizado</p>
+                            <p>Diversos cursos técnicos focados em Front-end, Back-end e integrações avançadas com o ERP Protheus.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Inglês Básico</h3>
+                            <p class="date">2025</p>
+                            <p>New U-Best, Ensino de Inglês. Foco em documentação técnica.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Portfólio -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title">Meu <span class="highlight">Portfólio</span></h2>
+                <!-- Grid de cards com projetos reais -->
+                <div class="grid">
+                    <!-- Projeto 1: ERP Delta -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/apontamento_erp1.png');"></div>
+                        <div class="card-info">
+                            <h3>ERP Delta — Angular + PO UI</h3>
+                            <p>Plataforma modular para modernizar a interação com o TOTVS Protheus. Apontamento de produção, importação de pedidos e auditoria de documentos em uma única SPA.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 2: Solicitação de Compras -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/purchase1.png');"></div>
+                        <div class="card-info">
+                            <h3>Módulo de Solicitação de Compras</h3>
+                            <p>Sistema com motor de validação inteligente que previne erros de classificação contábil. Interface master-detail e integração bidirecional com TOTVS Protheus.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 3: Gestão de Frota -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/frota1.png');"></div>
+                        <div class="card-info">
+                            <h3>Sistema de Gestão de Frota</h3>
+                            <p>Plataforma para gerenciamento de veículos com fluxo de aprovação multinível, check-in/out, upload de comprovantes e exportação de relatórios.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 4: Shop Floor -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/shopfloor1.png');"></div>
+                        <div class="card-info">
+                            <h3>Controle de Produção (Shop Floor)</h3>
+                            <p>Sistema para apontamento de produção em chão de fábrica. Controle de OPs, perdas, setup de máquinas e impressão de etiquetas ZPL.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 5: PMS -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/pms1.png');"></div>
+                        <div class="card-info">
+                            <h3>Sistema de Gestão de Projetos (PMS)</h3>
+                            <p>Plataforma avançada com Kanban drag-and-drop, Gantt customizado e colaboração em tempo real via Socket.io. Hierarquia infinita de sub-projetos.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 6: PM2 Manager -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/pm21.png');"></div>
+                        <div class="card-info">
+                            <h3>Gerenciador PM2 via Web</h3>
+                            <p>Interface web para monitorar, subir, parar e reiniciar processos Node.js com PM2. Backend em Python e frontend moderno sem uso de terminal.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 7: Transferência de Estoque -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/transfer1.png');"></div>
+                        <div class="card-info">
+                            <h3>Módulo de Transferência de Estoque</h3>
+                            <p>Sistema full-stack para movimentações internas com integração TOTVS Protheus. Validações em tempo real de saldos e controle de endereçamento.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 8: Supabase Auth -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/supa1.png');"></div>
+                        <div class="card-info">
+                            <h3>Auth & API Supabase</h3>
+                            <p>Sistema completo de autenticação, gestão de perfis e validação. APIs desenvolvidas em Supabase e consumidas por frontend próprio.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                    <!-- Projeto 9: SVG Interativo -->
+                    <div class="card">
+                        <div class="card-img" style="background-image: url('imagens/svg1.png');"></div>
+                        <div class="card-info">
+                            <h3>Gerador de SVG Interativo</h3>
+                            <p>Aplicativo desktop que processa arquivos SVG e gera versões interativas para web, facilitando visualização de dados gráficos.</p>
+                            <a href="https://jeanc-portfolio.vercel.app/" target="_blank" class="card-link">Ver Projeto</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Contato -->
+        <section id="contato" class="section bg-alt">
+            <div class="container">
+                <h2 class="section-title">Entre em <span class="highlight">Contato</span></h2>
+                <p style="text-align: center; margin-bottom: 2rem; color: var(--text-muted);">Estou sempre aberto para discutir novos projetos, ideias criativas ou oportunidades de fazer parte de suas visões. <br> <strong>E-mail direto: jeannn.dev@gmail.com</strong></p>
+                <div class="contact-wrapper">
+                    <!-- Formulário de contato para envio de mensagens -->
+                    <form id="contact-form" class="form">
+                        <div class="input-group">
+                            <label for="name">Nome Completo</label>
+                            <input type="text" id="name" name="name" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="input-group">
+                            <label for="email">E-mail</label>
+                            <!-- Campo de email para validação no JS -->
+                            <input type="text" id="email" name="email" placeholder="seu@email.com">
+                        </div>
+                        <div class="input-group">
+                            <label for="message">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Como posso te ajudar?"></textarea>
+                        </div>
+                        <button type="submit" class="btn submit-btn pulse-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+
+    <!-- Importação do arquivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
